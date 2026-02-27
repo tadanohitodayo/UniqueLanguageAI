@@ -1,0 +1,40 @@
+<Window
+    x:Class="UniqueLanguageAI.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <Grid>
+        <StackPanel Orientation="Vertical" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="25">
+            <TextBlock Text="Outlook AI Summarizer" FontSize="32" FontWeight="Bold" Foreground="MediumPurple" HorizontalAlignment="Center"/>
+
+            <Button x:Name="myButton" 
+                    Content="Microsoftアカウントにログイン（ブラウザが開きます）" 
+                    Click="myButton_Click" 
+                    Background="Purple" 
+                    Foreground="White" 
+                    Padding="25,15"
+                    FontSize="16"
+                    CornerRadius="10"/>
+
+            <Border Background="#F9F9F9" CornerRadius="12" Padding="25" BorderBrush="LightGray" BorderThickness="1">
+                <TextBlock x:Name="ResultText" 
+                           Text="ここに最新メールの件名が表示されます" 
+                           TextWrapping="Wrap" 
+                           MaxWidth="550" 
+                           FontSize="15"
+                           Foreground="#444444"/>
+            </Border>
+        </StackPanel>
+
+        <TextBlock Text="Designed by Ryo | 7-Year Dev Veteran" 
+                   VerticalAlignment="Bottom" 
+                   HorizontalAlignment="Right" 
+                   Margin="0,0,15,10" 
+                   FontSize="11" 
+                   Foreground="DarkGray" 
+                   FontStyle="Italic"/>
+    </Grid>
+</Window>
