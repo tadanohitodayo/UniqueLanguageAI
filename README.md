@@ -1,7 +1,7 @@
 # 🚀 Outlook AI Summarizer (Enterprise Prototype)
 
 ### 👤 Developer Profile
-- **Name:** Ryo
+- **Name:** Tadanohitodayo
 - **Experience:** 7+ Years (Started development in early childhood)
 - **Vision:** Building the next generation of AI-driven enterprise tools.
 
